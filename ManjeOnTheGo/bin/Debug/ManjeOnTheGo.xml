@@ -1,0 +1,376 @@
+﻿<?xml version="1.0"?>
+<doc>
+<assembly>
+<name>
+ManjeOnTheGo
+</name>
+</assembly>
+<members>
+<member name="T:ManjeOnTheGo.My.Resources.Resources">
+<summary>
+  A strongly-typed resource class, for looking up localized strings, etc.
+</summary>
+</member>
+<member name="P:ManjeOnTheGo.My.Resources.Resources.ResourceManager">
+<summary>
+  Returns the cached ResourceManager instance used by this class.
+</summary>
+</member>
+<member name="P:ManjeOnTheGo.My.Resources.Resources.Culture">
+<summary>
+  Overrides the current thread's CurrentUICulture property for all
+  resource lookups using this strongly typed resource class.
+</summary>
+</member>
+<member name="P:ManjeOnTheGo.My.Resources.Resources._10">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ManjeOnTheGo.My.Resources.Resources._set">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ManjeOnTheGo.My.Resources.Resources.bAyam">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ManjeOnTheGo.My.Resources.Resources.bDaging">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ManjeOnTheGo.My.Resources.Resources.benjo">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ManjeOnTheGo.My.Resources.Resources.burgerAla">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ManjeOnTheGo.My.Resources.Resources.burgerSet">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ManjeOnTheGo.My.Resources.Resources.burgerSet1">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ManjeOnTheGo.My.Resources.Resources.cheese_fries">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ManjeOnTheGo.My.Resources.Resources.cheese_fries1">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ManjeOnTheGo.My.Resources.Resources.cheeseNug">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ManjeOnTheGo.My.Resources.Resources.chickenPop">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ManjeOnTheGo.My.Resources.Resources.chickenWings">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ManjeOnTheGo.My.Resources.Resources.chickenWings1">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ManjeOnTheGo.My.Resources.Resources.ck_cheese">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ManjeOnTheGo.My.Resources.Resources.ck_cheese1">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ManjeOnTheGo.My.Resources.Resources.crispy">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ManjeOnTheGo.My.Resources.Resources.cropped_Cheezy_Wedges">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ManjeOnTheGo.My.Resources.Resources.Curved_Arrow_svg">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ManjeOnTheGo.My.Resources.Resources.food">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ManjeOnTheGo.My.Resources.Resources.French_Fries">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ManjeOnTheGo.My.Resources.Resources.icons8_about_50">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ManjeOnTheGo.My.Resources.Resources.icons8_account_24">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ManjeOnTheGo.My.Resources.Resources.icons8_cart_50">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ManjeOnTheGo.My.Resources.Resources.icons8_cart_501">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ManjeOnTheGo.My.Resources.Resources.icons8_close_window_50">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ManjeOnTheGo.My.Resources.Resources.icons8_close_window_501">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ManjeOnTheGo.My.Resources.Resources.icons8_close_window_502">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ManjeOnTheGo.My.Resources.Resources.icons8_close_window_503">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ManjeOnTheGo.My.Resources.Resources.icons8_close_window_504">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ManjeOnTheGo.My.Resources.Resources.icons8_email_50">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ManjeOnTheGo.My.Resources.Resources.icons8_food_cart_50">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ManjeOnTheGo.My.Resources.Resources.icons8_food_cart_501">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ManjeOnTheGo.My.Resources.Resources.icons8_fries_30">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ManjeOnTheGo.My.Resources.Resources.icons8_go_back_50">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ManjeOnTheGo.My.Resources.Resources.icons8_history_50">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ManjeOnTheGo.My.Resources.Resources.icons8_home_50">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ManjeOnTheGo.My.Resources.Resources.icons8_home_501">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ManjeOnTheGo.My.Resources.Resources.icons8_home_502">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ManjeOnTheGo.My.Resources.Resources.icons8_home_503">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ManjeOnTheGo.My.Resources.Resources.icons8_minimize_502">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ManjeOnTheGo.My.Resources.Resources.icons8_minimize_window_50">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ManjeOnTheGo.My.Resources.Resources.icons8_minimize_window_501">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ManjeOnTheGo.My.Resources.Resources.icons8_minimize_window_502">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ManjeOnTheGo.My.Resources.Resources.icons8_order_history_50">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ManjeOnTheGo.My.Resources.Resources.icons8_order_history_501">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ManjeOnTheGo.My.Resources.Resources.icons8_password_50">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ManjeOnTheGo.My.Resources.Resources.icons8_profile_picture_50">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ManjeOnTheGo.My.Resources.Resources.icons8_sign_up_50">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ManjeOnTheGo.My.Resources.Resources.icons8_staff_50">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ManjeOnTheGo.My.Resources.Resources.icons8_user_profile_50">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ManjeOnTheGo.My.Resources.Resources.icons8_user_profile_501">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ManjeOnTheGo.My.Resources.Resources.icons8_username_50">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ManjeOnTheGo.My.Resources.Resources.icons8_verification_50">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ManjeOnTheGo.My.Resources.Resources.icons8_verification_50__1_">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ManjeOnTheGo.My.Resources.Resources.logomanje_removebg_preview">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ManjeOnTheGo.My.Resources.Resources.male">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ManjeOnTheGo.My.Resources.Resources.MANJE">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ManjeOnTheGo.My.Resources.Resources.MANJE__1_">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ManjeOnTheGo.My.Resources.Resources.MANJE__2_">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ManjeOnTheGo.My.Resources.Resources.MANJEs">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ManjeOnTheGo.My.Resources.Resources.MANJEs1">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ManjeOnTheGo.My.Resources.Resources.Screenshot_2024_11_19_183417">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ManjeOnTheGo.My.Resources.Resources.Screenshot_2024_11_20_221354">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ManjeOnTheGo.My.Resources.Resources.Screenshot_2024_11_21_020653">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ManjeOnTheGo.My.Resources.Resources.Screenshot_2024_11_22_060351">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ManjeOnTheGo.My.Resources.Resources.set1">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ManjeOnTheGo.My.Resources.Resources.set4">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ManjeOnTheGo.My.Resources.Resources.sosej">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:ManjeOnTheGo.My.Resources.Resources.zinger">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+</members>
+</doc>

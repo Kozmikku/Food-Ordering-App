@@ -1,0 +1,70 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\USER\\source\\repos\\ManjeOnTheGo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C078F480-4B4F-4497-B12A-E4DC61E5872B}|ManjeOnTheGo\\ManjeOnTheGo.vbproj|c:\\users\\user\\source\\repos\\manjeonthego\\manjeonthego\\mobilesplashscreen.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{C078F480-4B4F-4497-B12A-E4DC61E5872B}|ManjeOnTheGo\\ManjeOnTheGo.vbproj|solutionrelative:manjeonthego\\mobilesplashscreen.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C078F480-4B4F-4497-B12A-E4DC61E5872B}|ManjeOnTheGo\\ManjeOnTheGo.vbproj|C:\\Users\\USER\\source\\repos\\ManjeOnTheGo\\manjeonthego\\frmaccessscreen.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{C078F480-4B4F-4497-B12A-E4DC61E5872B}|ManjeOnTheGo\\ManjeOnTheGo.vbproj|solutionrelative:manjeonthego\\frmaccessscreen.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MobileSplashScreen.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\ManjeOnTheGo\\ManjeOnTheGo\\MobileSplashScreen.vb",
+              "RelativeDocumentMoniker": "ManjeOnTheGo\\MobileSplashScreen.vb",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\ManjeOnTheGo\\ManjeOnTheGo\\MobileSplashScreen.vb [Design]",
+              "RelativeToolTip": "ManjeOnTheGo\\MobileSplashScreen.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-11-20T23:03:44.324Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmAccessScreen.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\ManjeOnTheGo\\ManjeOnTheGo\\frmAccessScreen.vb",
+              "RelativeDocumentMoniker": "ManjeOnTheGo\\frmAccessScreen.vb",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\ManjeOnTheGo\\ManjeOnTheGo\\frmAccessScreen.vb [Design]",
+              "RelativeToolTip": "ManjeOnTheGo\\frmAccessScreen.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-11-20T23:03:49.869Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{873151d0-cf2e-48cc-b4bf-ad0394f6a3c3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
