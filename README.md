@@ -12,6 +12,8 @@ We use Visual Basic as our programming language for this application to design a
 
 Features & UI
 -
+No | /
+-|:-
 1 | User Sign Up
 2 | User Login
 3 | Staff Login
