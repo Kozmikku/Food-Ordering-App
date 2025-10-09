@@ -1,5 +1,4 @@
-OMC 2024 Food Ordering Application
--
+# OMC 2024 Food Ordering Application
 Hello and Greetings,
 
 In our course: | /
@@ -10,8 +9,8 @@ FCB0025/FBB0025 | Introduction to Business Information System
 As stated above this is our group project during our foundation year of the September 2024 Semester for the [Oh My Code Competition](https://www.instagram.com/ohmycode_utp?igsh=MTJ1MGYzcGdmcXdzNg==). 
 We use Visual Basic as our programming language for this application to design a food ordering app. We ended up in 3rd place for this project among many other groups.
 
-Features & UI
--
+# Features & UI
+
 No | /
 -|:-
 1 | User Sign Up
@@ -28,8 +27,8 @@ No | /
 
 There are many other features that we could have added or improve on but given the 3 months of other events/programs piling up that we had and the limited knowledge, this was already sufficient for our first project together. 
 
-Documentation
--
+# Documentation
+
 Documentation that we prepared to submit to our Lecturers includes Source Codes and PDF Documents.
 Content | Path
 -|-
